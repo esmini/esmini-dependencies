@@ -1,5 +1,10 @@
 ## esmini-dependencies release notes
 
+### 2026-12-28 gtest-v1.18.0_1
+
+New libraries:
+- Add googletest 1.18.0
+
 ### 2026-11-17 sumo-v1.28.0_1
 
 New libraries:
