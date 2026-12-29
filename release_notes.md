@@ -1,5 +1,10 @@
 ## esmini-dependencies release notes
 
+### 2026-12-30 models-v1.0_1
+
+New package:
+- Add models-v1.0_1 package
+
 ### 2026-12-28 gtest-v1.18.0_1
 
 New libraries:
